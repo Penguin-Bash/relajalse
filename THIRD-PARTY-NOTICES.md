@@ -1,6 +1,6 @@
 # Avisos de software de terceros
 
-Relajalse utiliza los siguientes programas y componentes de terceros:
+RelajAlse utiliza los siguientes programas y componentes de terceros:
 
 ## Electron
 - Licencia: MIT
