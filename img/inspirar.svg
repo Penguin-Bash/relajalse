@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#F5F1E8"/>
+
+<!-- Cabeza -->
+<circle cx="150" cy="105" r="25" fill="#D9A17C"/>
+<path d="M126 105 Q120 75 150 77 Q180 77 174 105 Q160 87 126 105Z" fill="#45362F"/>
+
+<!-- Cara sonriente -->
+<g fill="none" stroke="#45362F" stroke-width="2" stroke-linecap="round">
+<path d="M137 105 Q141 109 145 105"/>
+<path d="M155 105 Q159 109 163 105"/>
+<path d="M141 117 Q150 126 159 117"/>
+</g>
+
+<!-- Cuerpo -->
+<path d="M125 140 Q150 125 175 140 L195 215 Q150 235 105 215Z" fill="#80AFA0"/>
+
+<!-- Brazos -->
+<path d="M125 150 Q95 175 75 220" fill="none" stroke="#D9A17C" stroke-width="12" stroke-linecap="round"/>
+<path d="M175 150 Q205 175 225 220" fill="none" stroke="#D9A17C" stroke-width="12" stroke-linecap="round"/>
+
+<!-- Piernas cruzadas -->
+<path d="M150 210 Q110 205 75 245 Q65 260 100 265 Q130 265 150 240 Q170 265 200 265 Q235 260 225 245 Q190 205 150 210Z" fill="#526F68"/>
+
+<!-- Manos -->
+<circle cx="75" cy="220" r="9" fill="#D9A17C"/>
+<circle cx="225" cy="220" r="9" fill="#D9A17C"/>
+
+<!-- Aire entrando -->
+<g fill="none" stroke="#70AFA9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M285 90 Q250 75 220 90 Q200 100 181 102"/>
+<path d="M181 102 L190 94 M181 102 L191 108"/>
+<path d="M300 112 Q255 100 225 110 Q200 115 181 112"/>
+<path d="M181 112 L190 105 M181 112 L190 119"/>
+<path d="M285 137 Q250 150 220 135 Q200 125 181 122"/>
+<path d="M181 122 L191 116 M181 122 L190 129"/>
+</g>
+
+<!-- Suelo -->
+<path d="M45 275 Q150 285 255 275" fill="none" stroke="#C8BFAE" stroke-width="2"/>
+</svg>
